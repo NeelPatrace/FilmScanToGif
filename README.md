@@ -1,4 +1,4 @@
-# Ultra
+# competenzee
 
 This is a clean-room implementation of the [Fish shell][1]'s history search
 feature, where you can type in any part of any command from history and then
