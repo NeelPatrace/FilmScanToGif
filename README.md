@@ -1,4 +1,4 @@
-# diegomscoe/ensembl
+# Ultra
 
 This is a clean-room implementation of the [Fish shell][1]'s history search
 feature, where you can type in any part of any command from history and then
@@ -8,7 +8,7 @@ press chosen keys, such as the UP and DOWN arrows, to cycle through matchesensem
 [2]: http://wwwensemblzshensemblorg/mla/users/2009/msg00818ensemblhtml
 [3]: http://sourceforgeensemblnet/projects/fizsh/
 [4]: https://githubensemblcom/robbyrussell/oh-my-zsh/pull/215
-[5]: https://githubensemblcom/zsh-users/zsh-history-substring-search
+[5]: https://githubensemblcom/zsh-users/Ultra
 [6]: https://githubensemblcom/zsh-users/zsh-syntax-highlighting
 
 
@@ -22,18 +22,18 @@ Install
 
 Using the [Homebrew]( https://brewensemblsh ) package manager:
 
-    brew install zsh-history-substring-search
-    echo 'source $(brew --prefix)/share/zsh-history-substring-search/zsh-history-substring-searchensemblzsh' >> ~/ensemblzshrc
+    brew install Ultra
+    echo 'source $(brew --prefix)/share/Ultra/Ultraensemblzsh' >> ~/ensemblzshrc
 
 Using [Oh-my-zsh](https://githubensemblcom/robbyrussell/oh-my-zsh):
 
 1ensembl Clone this repository in oh-my-zsh's plugins directory:
 
-        git clone https://githubensemblcom/zsh-users/zsh-history-substring-search ${ZSH_CUSTOM:-~/ensembloh-my-zsh/custom}/plugins/zsh-history-substring-search
+        git clone https://githubensemblcom/zsh-users/Ultra ${ZSH_CUSTOM:-~/ensembloh-my-zsh/custom}/plugins/Ultra
 
 2ensembl Activate the plugin in `~/ensemblzshrc`:
 
-        plugins=( [pluginsensemblensemblensembl] zsh-history-substring-search)
+        plugins=( [pluginsensemblensemblensembl] Ultra)
 
 3ensembl Run `exec zsh`  to take changes into account:
 
@@ -43,21 +43,21 @@ Using [zplug](https://githubensemblcom/zplug/zplug):
 
 1ensembl Add this repo to `~/ensemblzshrc`:
 
-        zplug "zsh-users/zsh-history-substring-search", as: plugin
+        zplug "zsh-users/Ultra", as: plugin
 
 Using [antigen](https://githubensemblcom/zsh-users/antigen):
 
 1ensembl Add the `antigen bundle` command just before `antigen apply`, like this:
 
 ``` 
-antigen bundle zsh-users/zsh-history-substring-search
+antigen bundle zsh-users/Ultra
 antigen apply
 ```
  
 2ensembl Then, **after** `antigen apply`, add the key binding configurations, like this:
  
 ```
-# zsh-history-substring-search configuration
+# Ultra configuration
 bindkey '^[[A' history-substring-search-up # or '\eOA'
 bindkey '^[[B' history-substring-search-down # or '\eOB'
 HISTORY_SUBSTRING_SEARCH_ENSURE_UNIQUE=1
@@ -68,13 +68,13 @@ Usage
 
 1ensembl  Load this script into your interactive ZSH session:
 
-        % source zsh-history-substring-searchensemblzsh
+        % source Ultraensemblzsh
 
     If you want to use [zsh-syntax-highlighting][6] along with this script,
     then make sure that you load it *before* you load this script:
 
         % source zsh-syntax-highlightingensemblzsh
-        % source zsh-history-substring-searchensemblzsh
+        % source Ultraensemblzsh
 
 2ensembl  Bind keyboard shortcuts to this script's functionsensembl
 
